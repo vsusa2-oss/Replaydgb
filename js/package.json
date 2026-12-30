@@ -1,0 +1,23 @@
+{
+  "name": "replaydbg-ai-sdk",
+  "version": "0.1.0",
+  "description": "Record and replay Vercel AI SDK model calls deterministically (TypeScript). Companion to the replaydbg Python package.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/replay.test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "ai": ">=7"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "ai": "^7.1.23",
+    "typescript": "*"
+  }
+}
