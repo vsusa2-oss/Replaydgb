@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "replaydbg"
+version = "0.1.0"
+description = "Record an AI agent run once, then replay it deterministically and step through failures."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+replaydbg = "replaydbg.cli:main"
+
+[tool.setuptools]
+packages = ["replaydbg"]
