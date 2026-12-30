@@ -11,7 +11,7 @@ AI agent bugs are hard to reproduce because the model and the tools answer diffe
 
 Limits: Python only, single-threaded agent loops, JSON-serializable requests, no web UI. Traces store requests in plain text, so scrub secrets before sharing them. Feedback on the API is especially welcome.
 
-Repo: <REPO_URL>
+Repo: https://github.com/vsusa2-oss/Replaydgb
 
 ## r/LocalLLaMA or r/MachineLearning
 
@@ -30,7 +30,7 @@ Looking for feedback on what adapters people need first.
 
 ## Agent-framework Discord or Slack
 
-Short message: "I made a small open-source tool that records an agent run and replays it deterministically, so intermittent tool failures can be reproduced. Python, MIT, no dependencies. Happy to take feedback on the API: <REPO_URL>"
+Short message: "I made a small open-source tool that records an agent run and replays it deterministically, so intermittent tool failures can be reproduced. Python, MIT, no dependencies. Happy to take feedback on the API: https://github.com/vsusa2-oss/Replaydgb"
 
 ## LinkedIn or blog
 
