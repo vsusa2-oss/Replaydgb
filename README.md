@@ -82,6 +82,12 @@ replaydbg show run.jsonl --upto 3      # stop after call #3
 replaydbg diff good.jsonl bad.jsonl    # first call where two runs differ
 ```
 
+## How it compares
+
+Other tools do record-and-replay for agents too, including [agentrr](https://pypi.org/project/agentrr/0.1.0a1/), [agrepl](https://github.com/Taiwrash/agrepl), [reeltime](https://pypi.org/project/reeltime/), and Docker's [cagent session recording](https://www.docker.com/blog/deterministic-ai-testing-with-session-recording-in-cagent/). Pick the one that fits your stack.
+
+replaydbg aims to be small: one Python file of core logic, no dependencies, and a local JSONL file you can read. Each replayed call is checked against the recording by kind, name, and arguments, so a changed call is caught where it happens rather than silently given a stale answer.
+
 ## Limits of the MVP
 
 - Single-threaded agent loops only. Concurrent calls are recorded in the order they are made, and replay expects that same order.
