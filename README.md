@@ -58,6 +58,10 @@ def price_lookup(item):
     ...  # live call, recorded on the first run and replayed afterwards
 ```
 
+## Vercel AI SDK (TypeScript)
+
+For `ai` (Vercel AI SDK) projects, see [`js/`](js/README.md). It provides `replayMiddleware` for `wrapLanguageModel` and writes the same trace format.
+
 ## What happens when code changes
 
 If you edit the agent and replay an old trace, replaying stops at the first call that no longer matches and tells you exactly where:
